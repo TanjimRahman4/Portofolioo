@@ -1,0 +1,114 @@
+:root {
+    --neon: #00ffff;
+    --bg: #0b0b0b;
+}
+
+body {
+    background: radial-gradient(circle at top, #001111, #000);
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar {
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(10px);
+}
+
+.nav-link {
+    color: var(--neon) !important;
+    text-shadow: 0 0 5px var(--neon);
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.neon-text {
+    font-size: 3rem;
+    color: var(--neon);
+    text-shadow: 0 0 15px var(--neon);
+    animation: glow 2s infinite alternate;
+}
+
+.role {
+    font-size: 1.3rem;
+    opacity: 0.8;
+}
+
+.profile-img {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    border: 4px solid var(--neon);
+    box-shadow: 0 0 40px var(--neon);
+    animation: float 3s ease-in-out infinite;
+}
+
+.section {
+    padding: 100px 0;
+}
+
+.section-title {
+    color: var(--neon);
+    text-shadow: 0 0 10px var(--neon);
+    margin-bottom: 40px;
+}
+
+.neon-card,
+.project-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(0, 255, 255, 0.3);
+    padding: 30px;
+    text-align: center;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.neon-card:hover,
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 30px var(--neon);
+}
+
+.btn-neon {
+    color: var(--neon);
+    border: 1px solid var(--neon);
+    padding: 10px 25px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn-neon:hover {
+    background: var(--neon);
+    color: black;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    opacity: 0.6;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px var(--neon);
+    }
+
+    to {
+        text-shadow: 0 0 30px var(--neon);
+    }
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
